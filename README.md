@@ -1,5 +1,7 @@
 # Remote Patient Monitoring — Live Clinical Trials Dashboard
 
+**Live app:** https://rpm-trials-dashboard.streamlit.app
+
 A live dashboard over the public **ClinicalTrials.gov API v2** (no key required). It fetches fresh data on every load, sorted by most recently updated, and surfaces a few decision-useful views instead of dumping the raw API.
 
 ## Run it (one line, after cloning)
@@ -35,7 +37,6 @@ Raw API is intentionally not dumped — a couple of clear views beat twenty nois
 
 ## What I'd do next with more time
 
-- Deploy to Streamlit Community Cloud for a hosted link.
 - Add a condition/keyword input so it's not hard-coded to one space.
 - Add a "counts over time" trend from start dates.
 - Cache to disk so cold loads are faster.
